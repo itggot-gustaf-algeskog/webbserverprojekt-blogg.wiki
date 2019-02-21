@@ -9,4 +9,15 @@ Det var lite klurigt att komma på hur man skulle designa gränssnittet så att 
 ## Vad ska du göra nästa gång?
 Jag ska börja programmera funktionerna.
 
+# 2019-02-21
+
+## Vad har du gjort?
+Jag började programmera några funktioner och började att fixa lite med css.
+
+## Vilka problem stötte du på?
+Att det funkade att klicka på en länk i google chrome men inte i mozilla firefox efter att jag gjorde länken till en knapp.
+
+## Vad ska du göra nästa gång?
+Förhoppningsvist fixa problemet jag stötte på och fortsätta fixa lite med css samt implementera fler funktioner på sidan.
+
  
