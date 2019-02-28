@@ -20,4 +20,15 @@ Att det funkade att klicka på en länk i google chrome men inte i mozilla firef
 ## Vad ska du göra nästa gång?
 Förhoppningsvist fixa problemet jag stötte på och fortsätta fixa lite med css samt implementera fler funktioner på sidan.
 
+# 2019-02-28
+
+## Vad har du gjort?
+Inte så mycket eftersom vi hade en presentation i början av lektionen som tog upp mestadelen av lektionen så jag hann inte sätta mig in så bra i projektet efter det.
+
+## Vilka problem stötte du på?
+Inga problem utom att jag hade lite tid.
+
+## Vad ska du göra nästa gång?
+Samma sak som jag skrev förra gången och försöka lägga till mer saker på startsidan.
+
  
