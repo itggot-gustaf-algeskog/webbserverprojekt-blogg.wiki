@@ -31,4 +31,15 @@ Inga problem utom att jag hade lite tid.
 ## Vad ska du göra nästa gång?
 Samma sak som jag skrev förra gången och försöka lägga till mer saker på startsidan.
 
+# 2019-03-07
+
+## Vad har du gjort?
+Jag har lagt till tre delsidor och stylat dem lite med css.
+
+## Vilka problem stötte du på?
+Att man inte kunde ha line-break i input texter samt att jag hade problem med att få ett fungerande gridsystem i forms.
+
+## Vad ska du göra nästa gång?
+Skapa de resterande funktionerna så att sidan blir funktionell och inte bara statisk.
+
  
