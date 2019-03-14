@@ -42,4 +42,15 @@ Att man inte kunde ha line-break i input texter samt att jag hade problem med at
 ## Vad ska du göra nästa gång?
 Skapa de resterande funktionerna så att sidan blir funktionell och inte bara statisk.
 
+# 2019-03-14
+
+## Vad har du gjort?
+Jag har skapat blogg-inläggs funktionen och gjort så man kan se dem på första sidan
+
+## Vilka problem stötte du på?
+Jag hade lite problem med att använda sessions eftersom jag hade glömt enable sessions.
+
+## Vad ska du göra nästa gång?
+Göra klart så mycket jag kan av sidan d.v.s fixa bilder och profilsida.
+
  
