@@ -53,4 +53,10 @@ Jag hade lite problem med att använda sessions eftersom jag hade glömt enable 
 ## Vad ska du göra nästa gång?
 Göra klart så mycket jag kan av sidan d.v.s fixa bilder och profilsida.
 
- 
+# 2019-03-17
+
+## Vad har du gjort?
+Jag gjorde uppdaterings funktionerna och delete funktionen på inlägg och andra små saker som optimerar sidan såsom confirm password vid registrering o.s.v.
+
+## Vilka problem stötte du på?
+Vet inte hur man ska läsa in bild ifrån sql och därav hade problem med det.
